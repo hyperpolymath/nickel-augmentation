@@ -18,9 +18,9 @@ ____
 *How it works:* `augmented/lib/rsr.ncl` defines Nickel contracts that are evaluated at `nickel
 export` time — which runs during `just build` and `just test`. The `AllowedLanguage` contract
 uses `std.contract.from_predicate` to check that a declared language string appears in the
-hardcoded RSR allowlist (rescript, rust, gleam, elixir, deno, bash, javascript, nickel, guile,
-julia, ocaml, haskell, ada, idris2, zig, v). Any value outside this list causes Nickel to fail
-with a contract violation at build time, before the configuration is ever deployed.
+hardcoded RSR allowlist (affinescript, rescript, rust, gleam, elixir, deno, bash, javascript,
+nickel, guile, julia, ocaml, haskell, ada, idris2, zig). Any value outside this list causes
+Nickel to fail with a contract violation at build time, before the configuration is ever deployed.
 `augmented/lib/security.ncl` adds analogous contracts for SPDX identifiers, HTTPS-only URL
 enforcement, and no-MD5/no-SHA1 checks. The prelude (`augmented/lib/prelude.ncl`) re-exports all
 modules so a consumer writes `let aug = import "./lib/prelude.ncl" in { lang | aug.rsr.AllowedLanguage }`.
