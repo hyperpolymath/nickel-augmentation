@@ -34,7 +34,6 @@
         lang
         [
           "affinescript",
-          "rescript",
           "rust",
           "gleam",
           "elixir",

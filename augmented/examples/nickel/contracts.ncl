@@ -11,7 +11,6 @@
         lang
         [
           "affinescript",
-          "rescript",
           "rust",
           "gleam",
           "deno",
