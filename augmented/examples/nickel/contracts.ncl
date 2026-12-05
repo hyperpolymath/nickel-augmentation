@@ -10,7 +10,7 @@
       std.array.elem
         lang
         [
-          "rescript",
+          "affinescript",
           "rust",
           "gleam",
           "deno",
